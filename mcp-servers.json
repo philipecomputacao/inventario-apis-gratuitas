@@ -8440,6 +8440,26 @@
     }
   },
   {
+    "slug": "mcp-altworthy",
+    "name": "Altworthy",
+    "url": "https://altworthy.com/agents",
+    "cat": {
+      "pt": "Servidores MCP - Pesquisa",
+      "en": "MCP Servers - Search",
+      "es": "Servidores MCP - Busqueda"
+    },
+    "tier": {
+      "pt": "Tier Gratuito",
+      "en": "Free Tier",
+      "es": "Tier Gratuito"
+    },
+    "obs": {
+      "pt": "Encontre alternativas aos aplicativos das big techs e confira quem é o dono de cada serviço. Dez ferramentas de consulta sem chave, até 1.000 produtos por dia. OAuth para enviar e acompanhar sugestões.",
+      "en": "Find alternatives to Big Tech apps and check who owns each service. Ten lookup tools need no key, up to 1,000 products a day. OAuth is required to submit and track suggestions.",
+      "es": "Busca alternativas a las aplicaciones de las grandes tecnológicas y comprueba quién controla cada servicio. Diez herramientas de consulta sin clave, hasta 1.000 productos al día. OAuth para enviar y consultar propuestas."
+    }
+  },
+  {
     "slug": "mcp-gitviz",
     "name": "GitViz",
     "url": "https://mcpservers.org/pt-BR/servers/GIT-Viz-Team/GitViz-MCP",
